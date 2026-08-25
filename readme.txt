@@ -3,8 +3,8 @@ Contributors: Payam Ava - Heydaripour
 Plugin URI: https://github.com/AmirheydaripourOdin1133/wp-form-security-code
 Requires at least: 6.0
 Tested up to: 6.8
-Requires PHP: 8.0
-Stable tag: 1.0.9
+Requires PHP: 7.4
+Stable tag: 1.0.10
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: captcha, security, login, comments, contact form 7
@@ -17,7 +17,7 @@ Tags: captcha, security, login, comments, contact form 7
 * یک‌بارمصرف با transient و مقایسه timing-safe
 * فرم ورود (فقط wp-login.php)، دیدگاه نوشته‌ها، Contact Form 7
 * اعتبارسنجی Ajax برای دیدگاه‌ها با نمایش خطای inline
-* مستثنی‌سازی Digits، REST و XML-RPC از کپچای ورود
+* مستثنی‌سازی REST و XML-RPC از کپچای ورود
 * پنل تنظیمات برای فعال/غیرفعال کردن هر فرم
 * محدودیت نرخ درخواست (Rate limit)
 * پشتیبانی از ارقام فارسی/عربی
@@ -34,10 +34,6 @@ Tags: captcha, security, login, comments, contact form 7
 
 == Frequently Asked Questions ==
 
-= آیا با پلاگین Digits تداخل دارد؟ =
-
-خیر. کپچای ورود فقط روی `wp-login.php` استاندارد اعمال می‌شود و جریان‌های Digits (OTP، مودال، shortcode) مستثنی‌اند.
-
 = چرا بعد از ارسال دیدگاه صفحه رفرش می‌شود؟ =
 
 در نسخه‌های جدید، اعتبارسنجی قبل از ارسال با Ajax انجام می‌شود و خطا به‌صورت inline نمایش داده می‌شود.
@@ -47,6 +43,11 @@ Tags: captcha, security, login, comments, contact form 7
 بله. پس از خطای Ajax، توکن کپچا به‌صورت خودکار تازه می‌شود.
 
 == Changelog ==
+
+= 1.0.10 =
+* حذف کامل منطق تشخیص/سازگاری با پلاگین Digits — بدون هیچ تداخلی
+* بهبود سازگاری با PHP 7.4 (حذف str_contains)
+* Requires PHP از 8.0 به 7.4 کاهش یافت
 
 = 1.0.9 =
 * رفع خطای کاذب در اولین ارسال دیدگاه (قفل تا submit واقعی، WeakSet)

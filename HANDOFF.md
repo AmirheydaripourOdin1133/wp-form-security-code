@@ -72,7 +72,7 @@
 
 | مورد | حداقل |
 |------|--------|
-| PHP | 8.0 |
+| PHP | 7.4 |
 | WordPress | 6.0 |
 | افزونه PHP **GD** | برای تصویر کپچا |
 
@@ -253,7 +253,7 @@ Localized object: `fscCaptcha` → `{ ajaxUrl, nonce, i18n }`.
 
 ### Login (`LoginForm`)
 
-کپچا **فقط** روی `wp-login.php` استاندارد — نه Digits، نه مودال، نه `wp_login_form()` فرانت.
+کپچا **فقط** روی `wp-login.php` استاندارد — نه مودال، نه `wp_login_form()` فرانت.
 
 | هوک | نقش |
 |-----|-----|
@@ -262,7 +262,7 @@ Localized object: `fscCaptcha` → `{ ajaxUrl, nonce, i18n }`.
 | `authenticate` (prio 30) | اعتبارسنجی |
 
 مستثنی‌ها (`LoginExclusions`):
-- Digits (OTP / مودال / shortcode / `?login=true`)
+- صفحات فرانت (هر چیزی جز `wp-login.php`)
 - REST / XML-RPC
 - درخواست‌های بدون فیلد `fsc_captcha` (لاگین افزونه‌های دیگر)
 
@@ -382,7 +382,7 @@ git push -u origin main
 - [ ] GD فعال → تصویر PNG لود می‌شود
 - [ ] کلیک روی تصویر → کد جدید
 - [ ] ورود: کد خالی / نادرست / صحیح
-- [ ] ورود: Digits و REST بدون کپچا
+- [ ] ورود: REST و XML-RPC بدون کپچا
 - [ ] دیدگاه: Ajax pre-check؛ خطای inline؛ ارسال موفق در اولین تلاش
 - [ ] دیدگاه: جایگاه بالای دکمه ارسال؛ مهمان و کاربر واردشده با/بدون skip
 - [ ] CF7 Ajax: خطای کپچا سپس رفرش خودکار توکن و ارسال مجدد

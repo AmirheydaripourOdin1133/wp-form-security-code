@@ -2,7 +2,7 @@
 /**
  * WordPress login form integration.
  *
- * Captcha applies only to native wp-login.php — not Digits or other frontend login UIs.
+ * Captcha applies only to native wp-login.php — not other frontend login UIs.
  *
  * @package FormSecurityCode
  */

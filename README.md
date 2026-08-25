@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **نسخه** | `1.0.9` |
-| **PHP** | 8.0+ |
+| **PHP** | 7.4+ |
 | **WordPress** | 6.0+ |
 | **Text domain** | `wp-form-security-code` |
 | **Namespace** | `FormSecurityCode` |
@@ -32,7 +32,7 @@ git clone https://github.com/AmirheydaripourOdin1133/wp-form-security-code.git w
 
 | فرم | توضیح |
 |-----|--------|
-| ورود وردپرس (`wp-login.php`) | فقط صفحه ورود استاندارد؛ Digits و REST/XML-RPC مستثنی |
+| ورود وردپرس (`wp-login.php`) | فقط صفحه ورود استاندارد؛ REST/XML-RPC مستثنی |
 | دیدگاه نوشته‌ها | بالای دکمه ارسال؛ اعتبارسنجی Ajax با خطای inline؛ رد شدن برای کاربر واردشده اختیاری |
 | Contact Form 7 | تزریق فیلد + اعتبارسنجی Ajax + رفرش خودکار توکن پس از خطا |
 
