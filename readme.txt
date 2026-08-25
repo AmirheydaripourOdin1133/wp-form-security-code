@@ -45,6 +45,7 @@ Tags: captcha, security, login, comments, contact form 7
 == Changelog ==
 
 = 1.0.10 =
+* رفع تکرار شدن منو و صفحه تنظیمات (گارد ضد ثبت دوباره در Menu)
 * حذف کامل منطق تشخیص/سازگاری با پلاگین Digits — بدون هیچ تداخلی
 * بهبود سازگاری با PHP 7.4 (حذف str_contains)
 * Requires PHP از 8.0 به 7.4 کاهش یافت

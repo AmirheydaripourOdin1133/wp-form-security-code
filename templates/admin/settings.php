@@ -80,7 +80,7 @@ use FormSecurityCode\Admin\Settings;
 		<ul>
 			<li><?php esc_html_e( 'کد امنیتی یک‌بارمصرف است؛ پس از هر تلاش (موفق یا ناموفق) باید کد جدید وارد شود.', 'wp-form-security-code' ); ?></li>
 			<li><?php esc_html_e( 'صفحات دارای فرم را در صورت استفاده از Full Page Cache مستثنی کنید تا تصویر و توکن کپچا کهنه نشود.', 'wp-form-security-code' ); ?></li>
-			<li><?php esc_html_e( 'پیش‌نیاز سرور: PHP 8.0+، وردپرس 6.0+، افزونه GD.', 'wp-form-security-code' ); ?></li>
+			<li><?php esc_html_e( 'پیش‌نیاز سرور: PHP 7.4+، وردپرس 6.0+، افزونه GD.', 'wp-form-security-code' ); ?></li>
 		</ul>
 	</div>
 </div>

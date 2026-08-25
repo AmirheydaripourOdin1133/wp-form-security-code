@@ -17,9 +17,22 @@ class Menu {
 	public const PAGE_SLUG = 'wp-form-security-code';
 
 	/**
+	 * Whether hooks were already registered (guard against double load).
+	 *
+	 * @var bool
+	 */
+	private static bool $registered = false;
+
+	/**
 	 * Register hooks.
 	 */
 	public function register(): void {
+		if ( self::$registered ) {
+			return;
+		}
+
+		self::$registered = true;
+
 		add_action( 'admin_menu', array( $this, 'add_menu' ) );
 		add_action( 'admin_init', array( $this, 'register_settings' ) );
 		add_action( 'admin_enqueue_scripts', array( $this, 'enqueue' ) );
